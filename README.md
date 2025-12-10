@@ -14,7 +14,7 @@ Measure the accuracy, reconstruction error, and variance explained by the retain
 Analyze the effect of dimensionality reduction on the overall information retention in the dataset.
 
 Files
-
+https://github.com/Siddartha-2002/Machine-Learning.git
 24074693 ML code.ipynb: The main Python script containing code for applying PCA to the MNIST dataset, performing classification with logistic regression, and generating visualizations.
 
 mnist_data.csv: The MNIST dataset used for this analysis (or similar dataset).
